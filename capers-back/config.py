@@ -1,0 +1,1 @@
+STRICT_SLASHES = False
